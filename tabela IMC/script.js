@@ -25,3 +25,17 @@ linhas.forEach(function (linha) {
         linha.classList.add("outros");
     }
 });
+
+input.addEventListener('input', () => {
+    let busca = input.value.toLowerCase();
+
+    linhas.forEach(linha => {
+        let texto = linha.children[5].textContent.toLowerCase();
+
+        if (texto.includes(busca)) {
+            linha.classList.remove("invisivel");
+        } else {
+            linha.classList.add("invisivel");
+        }
+    });
+});
