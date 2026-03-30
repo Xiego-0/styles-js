@@ -1,5 +1,7 @@
 import { calcularImc, classificarImc } from "./opc.js";
 
+let input = document.querySelector('.entrada')
+
 let linhas = document.querySelectorAll("tbody tr");
 
 linhas.forEach(function (linha) {

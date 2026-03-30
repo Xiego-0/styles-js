@@ -41,3 +41,7 @@ tr.outros {
     border: 2px solid orange;
     background-color: gray;
 }
+
+.invisivel{
+    display: none;
+ }
